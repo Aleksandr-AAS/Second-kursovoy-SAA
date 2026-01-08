@@ -1,0 +1,1907 @@
+[
+  {
+    "id": "129209570",
+    "name": "Тестировщик",
+    "url": "https://hh.ru/vacancy/129209570",
+    "company": "Менделеев Мед",
+    "company_url": "https://hh.ru/employer/11778170",
+    "salary_from": 80000,
+    "salary_to": 120000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт работы с инструментами автотестирования (например: Selenium, Cypress, Playwright, Appium и др.). Навыки программирования (<highlighttext>Java</highlighttext> / Kotlin / JavaScript / Python). ",
+      "responsibility": "Проведение ручного тестирования web- и mobile-приложений (iOS / Android). Анализ требований и участие в их уточнении с аналитиками и продакт..."
+    },
+    "area": "Москва",
+    "published_at": "2026-01-06 19:40:35"
+  },
+  {
+    "id": "128366116",
+    "name": "Junior Java разработчик",
+    "url": "https://hh.ru/vacancy/128366116",
+    "company": "НТ Разработки",
+    "company_url": "https://hh.ru/employer/3011723",
+    "salary_from": 80000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Уверенное знание <highlighttext>java</highlighttext>. Понимание основ работы web-приложения. Понимание основ алгоритмизации. Опыт работы с NoSQL хранилищами. Знакомство с Spring (Core...",
+      "responsibility": "Разработка бэкэнда новых проектов компании. Поддержка существующих проектов компании."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-03 10:30:32"
+  },
+  {
+    "id": "128505055",
+    "name": "Full-stack разработчик / AI-разработчик / Вайбкодер / No-code разработчик",
+    "url": "https://hh.ru/vacancy/128505055",
+    "company": "BIRCH",
+    "company_url": "https://hh.ru/employer/3571652",
+    "salary_from": 220000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт программирования без вайбкодинга. Опыт вайбкодинга и работы в разных сервисах для помощи программистам. Технический склад ума. Видимый прогресс в...",
+      "responsibility": "Разработать сервис для мотивации участниц фитнес-марафонов, который позволяет прослушивать мини-лекции, писать свои мысли, получать обратную связь от нейросети..."
+    },
+    "area": "Москва",
+    "published_at": "2026-01-06 15:27:15"
+  },
+  {
+    "id": "128938288",
+    "name": "Java developer",
+    "url": "https://hh.ru/vacancy/128938288",
+    "company": "Банки.ру",
+    "company_url": "https://hh.ru/employer/72986",
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Знание <highlighttext>Java</highlighttext>(11+). Опыт разработки REST API. Знание Spring. Умение писать Unit-тесты и знание для чего они нужны...",
+      "responsibility": "Разработка микросервисов финансового маркетплейса. Участие в детализации требований, проектировании архитектуры. Jaeger."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-22 09:32:21"
+  },
+  {
+    "id": "128373566",
+    "name": "Junior Backend разработчик",
+    "url": "https://hh.ru/vacancy/128373566",
+    "company": "Your CodeReview",
+    "company_url": "https://hh.ru/employer/5962259",
+    "salary_from": 80000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "Нет опыта",
+    "employment": "Частичная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Базовые знания Python (или другого нашего backend-языка, например, <highlighttext>Java</highlighttext>/Go/PHP — укажите актуальный) и понимание основ ООП. ",
+      "responsibility": "Комплексная разработка бэкенд-логики: от создания отдельных API-эндпоинтов и сервисов до интеграции с базами данных, внешними API и микросервисной..."
+    },
+    "area": "Казань",
+    "published_at": "2025-12-03 12:14:31"
+  },
+  {
+    "id": "128922898",
+    "name": "Младший Java-разработчик (стажер)",
+    "url": "https://hh.ru/vacancy/128922898",
+    "company": "Axenix (ранее Accenture)",
+    "company_url": "https://hh.ru/employer/4080",
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Обладаешь навыками алгоритмизации и знаниями баз данных (в том числе SQL). Знаешь принципы ООП и можешь писать код на <highlighttext>Java</highlighttext>. ",
+      "responsibility": "Процесс отбора на стажировку: 4. Приходи на техническое и финальное интервью."
+    },
+    "area": "Тверь",
+    "published_at": "2025-12-26 13:33:42"
+  },
+  {
+    "id": "128998281",
+    "name": "Middle Backend Engineer / Бэкэнд Разработчик",
+    "url": "https://hh.ru/vacancy/128998281",
+    "company": "Podscribe",
+    "company_url": "https://hh.ru/employer/9091068",
+    "salary_from": 3000,
+    "salary_to": 5000,
+    "salary_currency": "USD",
+    "salary_gross": true,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Обязательный опыт работы с одним из бэкенд-стеков: Python, <highlighttext>Java</highlighttext>, Golang или Node.js. Опыт работы с базами данных (SQL), умение...",
+      "responsibility": "Competitive salary and benefits. Challenging projects involving large-scale data processing and real-time analytics. Opportunities to work on cutting..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-24 11:24:23"
+  },
+  {
+    "id": "128770812",
+    "name": "Тестировщик (QA)",
+    "url": "https://hh.ru/vacancy/128770812",
+    "company": "Pimax",
+    "company_url": "https://hh.ru/employer/2120662",
+    "salary_from": 100000,
+    "salary_to": 150000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Знание основ работы с DevTools (Console, Network, Elements). Опыт работы с DEVtools. Основы автоматизации (знание Python/JavaScript/<highlighttext>Java</highlighttext> на уровне...",
+      "responsibility": "Тестирование новых функций и выполненных задач (функциональное, регрессионное, UI-тестирование). Проверка соответствия результата техническому заданию, прототипам и макетам. "
+    },
+    "area": "Москва",
+    "published_at": "2026-01-06 09:04:47"
+  },
+  {
+    "id": "128425672",
+    "name": "Java-разработчик",
+    "url": "https://hh.ru/vacancy/128425672",
+    "company": "PashaPay",
+    "company_url": "https://hh.ru/employer/8963452",
+    "experience": "Более 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Не менее 4-5 лет работы с <highlighttext>Java</highlighttext> 8 и выше. Опыт работы с Kafka/Redis. Опыт работы над архитектурными...",
+      "responsibility": "Сопровождение бизнес-задач от идеи до релиза и поддержки. Участие в инспекции и адаптации процессов команды. Проектирование архитектуры решений и..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-04 12:03:00"
+  },
+  {
+    "id": "128317568",
+    "name": "Тестировщик ПО",
+    "url": "https://hh.ru/vacancy/128317568",
+    "company": "WMT",
+    "company_url": "https://hh.ru/employer/4334427",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Тестировщик ПО только с банковским опытом в тестировании процессинга! - Опыт работы в тестировании ПО строго от 5 лет! - ",
+      "responsibility": "проведение различных видов тестирования (регрессионное, функциональное, интеграционное и т.д.). - проведение приёмо-сдаточных испытаний. - помощь в сопровождении системы, урегулировании аварий. - "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-02 13:41:35"
+  },
+  {
+    "id": "128764084",
+    "name": "Backend-разработчик (Java/Spring Boot)",
+    "url": "https://hh.ru/vacancy/128764084",
+    "company": "Реюнико",
+    "company_url": "https://hh.ru/employer/3088227",
+    "salary_from": 200000,
+    "salary_to": 300000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт разработки на <highlighttext>Java</highlighttext> 17+ и Spring Boot. Понимание архитектурных подходов: REST, Event-Driven, Microservices. Опыт работы с реляционными...",
+      "responsibility": "Разрабатывать микросервисы на <highlighttext>Java</highlighttext> 17+ и Spring Boot. Проектировать и реализовывать API (REST, Apache Kafka). Интегрировать сервисы с внутренними..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-15 19:57:19"
+  },
+  {
+    "id": "128880134",
+    "name": "Web-разработчик",
+    "url": "https://hh.ru/vacancy/128880134",
+    "company": "Москва Сити Секьюритиз",
+    "company_url": "https://hh.ru/employer/2432746",
+    "salary_from": 200000,
+    "salary_to": 250000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Уверенное владение языком JS. Знание SQL, TSQL - обязательное условие знание нативного SQL. Понимание Rest API. Требуемые знания nodeJS, ReactJS , framework...",
+      "responsibility": "Рефакторинг текущего кода. Разработка нового функционала. Адекватно оценивать сроки выполнения поставленных задач. Интеграция с другими сервисами. Взаимодействие с другими отделами."
+    },
+    "area": "Москва",
+    "published_at": "2026-01-05 18:00:44"
+  },
+  {
+    "id": "129209892",
+    "name": "Full-stack разработчик (CRM система)",
+    "url": "https://hh.ru/vacancy/129209892",
+    "company": "Style Accessories Global HK Limited",
+    "company_url": "https://hh.ru/employer/12080954",
+    "salary_from": 250000,
+    "salary_to": 300000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт коммерческой разработки от 3 лет. Уверенный full-stack профиль. Математическое / физико-математическое / техническое образование. Стек: Next.js, Supabase, Tailwind, shadcn...",
+      "responsibility": "Разработка и развитие CRM-системы (frontend + backend). Проектирование архитектуры, моделей данных и бизнес-логики. Реализация новых модулей и функциональности. "
+    },
+    "area": "Москва",
+    "published_at": "2026-01-06 21:10:39"
+  },
+  {
+    "id": "128146630",
+    "name": "Бэкенд-разработчик",
+    "url": "https://hh.ru/vacancy/128146630",
+    "company": "Альта Виа",
+    "company_url": "https://hh.ru/employer/1344997",
+    "salary_from": 350000,
+    "salary_to": 350000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Глубокие знания Spring Framework (Spring Boot, Spring MVC, Spring Data, Spring Security). Опыт работы с SQL (оптимизация запросов, индексы, транзакции). ",
+      "responsibility": "Реализация основных функций продукта. Проектирование схемы БД, написание эффективных запросов, оптимизация работы с данными, обеспечение целостности и сохранности данных. "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-04 23:42:39"
+  },
+  {
+    "id": "129021591",
+    "name": "Инженер-программист",
+    "url": "https://hh.ru/vacancy/129021591",
+    "company": "Вэлворк",
+    "company_url": "https://hh.ru/employer/12052201",
+    "salary_from": 65000,
+    "salary_to": 125000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт работы с Wiren Board. Знакомство с протоколами KNX, DALI, Modbus, Zigbee. Опыт настройки Home Assistant или других системы умного...",
+      "responsibility": "Проверка собранных щитов автоматизации: первичная настройка и диагностика устройств, обновление прошивок, установка ПО. Настройка и тестирование шинных протоколов (Modbus, KNX..."
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2026-01-05 19:58:28"
+  },
+  {
+    "id": "126052288",
+    "name": "DevOps инженер",
+    "url": "https://hh.ru/vacancy/126052288",
+    "company": "Galileosky",
+    "company_url": "https://hh.ru/employer/876074",
+    "salary_to": 550000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "Более 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт коммерческой работы в роли DevOps — не менее 3-х лет. Глубокое знание Kubernetes и оркестрации контейнеров. Уверенное владение Git...",
+      "responsibility": "Развитие инфраструктуры высоконагруженной IoT-платформы с миллионами подключенных устройств. Создание и оптимизация CI/CD пайплайнов для непрерывной поставки. "
+    },
+    "area": "Пермь",
+    "published_at": "2025-12-26 08:36:19"
+  },
+  {
+    "id": "128388813",
+    "name": "Инженер по тестированию",
+    "url": "https://hh.ru/vacancy/128388813",
+    "company": "WMT",
+    "company_url": "https://hh.ru/employer/4334427",
+    "salary_to": 180000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт работы с файловыми хранилищами (S3). Базовые навыки <highlighttext>Java</highlighttext> / <highlighttext>Java</highlighttext> Core, опыт в автоматизации тестирования (JUnit, TestNG, Selenium/Selenide...",
+      "responsibility": "Работа над развитием процессинговой платформы в рамках крупного высоконагруженного финансового продукта. В фокусе — обеспечение качества ПО, организация процессов тестирования и..."
+    },
+    "area": "Краснодар",
+    "published_at": "2025-12-03 16:06:35"
+  },
+  {
+    "id": "123256918",
+    "name": "Младший разработчик",
+    "url": "https://hh.ru/vacancy/123256918",
+    "company": "Бизнес Технологии",
+    "company_url": "https://hh.ru/employer/14809",
+    "salary_from": 60000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Понимания принципов объектно-ориентированного программирования, знание одного или нескольких языков высокого уровня (C++, <highlighttext>java</highlighttext>, pascal). Ответственность, самостоятельность, инициативность. ",
+      "responsibility": null
+    },
+    "area": "Казань",
+    "published_at": "2026-01-06 13:57:29"
+  },
+  {
+    "id": "128324838",
+    "name": "Фулл-стек тестировщик (Стажировка)",
+    "url": "https://hh.ru/vacancy/128324838",
+    "company": "Банк Санкт-Петербург",
+    "company_url": "https://hh.ru/employer/3783",
+    "experience": "Нет опыта",
+    "employment": "Частичная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "...reporting; <highlighttext>java</highlighttext>-logging; ReportPortal. <highlighttext>Java</highlighttext> и основы программирования-<highlighttext>java</highlighttext>-core; <highlighttext>java</highlighttext>-functional-interfaces; <highlighttext>java</highlighttext>-io-streams; <highlighttext>java</highlighttext>-stream-api; <highlighttext>Java</highlighttext>...",
+      "responsibility": "Автоматизировать новые тестовые сценарии и актуализировать существующие автотесты. Выполнять запуск автотестов и анализировать результаты. Анализировать тестовые сценарии на предмет пригодности..."
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2026-01-05 14:25:13"
+  },
+  {
+    "id": "128444101",
+    "name": "Бизнес-аналитик (GameDev)",
+    "url": "https://hh.ru/vacancy/128444101",
+    "company": "Эксбо Север",
+    "company_url": "https://hh.ru/employer/3106292",
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Со знанием SQL. С опытом проектирования структур данных. Знание PHP/<highlighttext>Java</highlighttext>. Понимание процессов производства IT продукта. Опыт администрирования корпоративных сервисов...",
+      "responsibility": "Осуществлять формализацию бизнес-процессов. Строить модели бизнес-процессов в нотациях BPMN, UML. Заниматься совершенствованием и реинжинирингом бизнес-процессов. "
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2026-01-06 17:15:20"
+  },
+  {
+    "id": "128726330",
+    "name": "Методист-продюсер для пересборки образовательных курсов",
+    "url": "https://hh.ru/vacancy/128726330",
+    "company": "QA.Guru",
+    "company_url": "https://hh.ru/employer/12379853",
+    "salary_from": 140000,
+    "salary_to": 160000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт в EdTech: есть подтвержденный опыт продюсирования или методологической работы с онлайн-курсами. Понимаешь цикл создания продукта от идеи до...",
+      "responsibility": "Аудит и пересборка продуктов: Проводить глубокий анализ текущих курсов (структура, методология, контент). Находить «узкие места» и пересобирать продукты так, чтобы..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-14 19:05:45"
+  },
+  {
+    "id": "128989159",
+    "name": "Программист микроконтроллеров",
+    "url": "https://hh.ru/vacancy/128989159",
+    "company": "Стекломаш",
+    "company_url": "https://hh.ru/employer/141468",
+    "salary_from": 120000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Знание алгоритмов цифровой обработки сигналов. Высшее профильное образование: Опыт работы инженером-программистом будет преимуществом. Чтение электрических схем. Уверенное знание работы...",
+      "responsibility": "Разработка API и библиотек управления устройством, подготовка примеров. Разработка ПО стендов автоматизированной загрузки и тестирования для производства. Пуско-наладка новых..."
+    },
+    "area": "Орехово-Зуево (Московская область)",
+    "published_at": "2025-12-24 02:19:40"
+  },
+  {
+    "id": "129078086",
+    "name": "Стажер-исследователь веб-безопасности",
+    "url": "https://hh.ru/vacancy/129078086",
+    "company": "НеоБИТ",
+    "company_url": "https://hh.ru/employer/802210",
+    "experience": "Нет опыта",
+    "employment": "Частичная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт программирования на Go, Python, TypeScript/JavaScript (Node.js), C#, C/C++, <highlighttext>Java</highlighttext>, Kotlin, Swift. Базовые знания SQL, понимание нормальных форм...",
+      "responsibility": "Участвовать в исследованиях и создании PoC-приложений. Дорабатывать функционал веб-приложений. Систематизировать и писать документацию по проектам. Прорабатывать гипотезы, реализовывать..."
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2025-12-26 14:46:57"
+  },
+  {
+    "id": "127760413",
+    "name": "Junior разработчик (Тюмень, офис)",
+    "url": "https://hh.ru/vacancy/127760413",
+    "company": "Фармация",
+    "company_url": "https://hh.ru/employer/980814",
+    "salary_from": 70000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Навыки программирования <highlighttext>java</highlighttext>, C#. Уверенное владение языком запросов SQL. Профильное высшее образование.",
+      "responsibility": "Доработка Android приложения на <highlighttext>java</highlighttext>. Доработка ERP системы Аптека-Фармация (Delphi). Участие в обсуждении архитектурных решений и выборе технических подходов. "
+    },
+    "area": "Тюмень",
+    "published_at": "2025-12-23 06:46:44"
+  },
+  {
+    "id": "128431963",
+    "name": "QA Engineer / тестировщик",
+    "url": "https://hh.ru/vacancy/128431963",
+    "company": "Рэд",
+    "company_url": "https://hh.ru/employer/9067012",
+    "salary_from": 129000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт коммерческого тестирования от 1 года. Навыки ручного тестирования мобильных приложений (Android и iOS). Знание инструментов: Charles, Postman, Firebase/Crashlytics...",
+      "responsibility": "Участвовать в тестировании новых фич на Android / iOS перед релизами. Проводить регрессионное тестирование в предрелизные дни. Оперативно проверять баги, воспроизводить..."
+    },
+    "area": "Нижний Новгород",
+    "published_at": "2026-01-06 13:47:45"
+  },
+  {
+    "id": "127483700",
+    "name": "Стажер Java разработчик",
+    "url": "https://hh.ru/vacancy/127483700",
+    "company": "КРОК",
+    "company_url": "https://hh.ru/employer/2987",
+    "experience": "Нет опыта",
+    "employment": "Частичная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "НАШИ ОЖИДАНИЯ: Получаешь высшее техническое образование. Имеешь хорошие теоретические знания <highlighttext>Java</highlighttext>, алгоритмов и ООП. Знаком с Linux. Имеешь желание писать...",
+      "responsibility": "Участвовать в проектах по разработке инфраструктурного программного обеспечения в backend."
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2025-12-10 15:26:21"
+  },
+  {
+    "id": "128951283",
+    "name": "Data Scientist в команду Пополнения",
+    "url": "https://hh.ru/vacancy/128951283",
+    "company": "X5 Tech",
+    "company_url": "https://hh.ru/employer/9352463",
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт в качестве Data Scientist или ML engineer от 3ех лет. Знание Python. Знание классических алгоритмов и структур данных. ",
+      "responsibility": "Строить прогноз (непосредственно задача регрессии, генерация новых фичей, оптимизация/переосмысление существующих, эксперименты с архитектурами). Оценивать качество текущего решения. "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-22 14:16:41"
+  },
+  {
+    "id": "128912949",
+    "name": "QA Engineer Manual",
+    "url": "https://hh.ru/vacancy/128912949",
+    "company": "РВД Инфосистемы",
+    "company_url": "https://hh.ru/employer/2593061",
+    "salary_from": 155000,
+    "salary_to": 160000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Знакомство с языками программирования (Python/<highlighttext>Java</highlighttext>/JavaScript). Знание гибких методологий разработки ПО, в частности, умение работать по методологии SCRUM. ",
+      "responsibility": "Актуализация документации по продукту по результатам тестирования. Возможны задачи по разработке и поддержке автотестов (Python/<highlighttext>Java</highlighttext>, Git). Взаимодействие с разработчиками..."
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2025-12-19 13:18:29"
+  },
+  {
+    "id": "128339147",
+    "name": "Аналитик-исследователь | Data Analyst",
+    "url": "https://hh.ru/vacancy/128339147",
+    "company": "Цифровой Двойник",
+    "company_url": "https://hh.ru/employer/4436774",
+    "salary_from": 120000,
+    "salary_to": 200000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Анализировать данные (инженерные, экономические, производственные, эксплуатационные). Проектировать аккуратные и осмысленные организационно-технические решения, учитывающие ограничения и цели. Специальные компетенции: Подтвержденные...",
+      "responsibility": "Обрабатывать слабоструктурированные данные и производить расчеты с помощью (одного из) R / SQL / <highlighttext>Java</highlighttext> / C++. Визуализировать данные с помощью библиотек R..."
+    },
+    "area": "Уфа",
+    "published_at": "2025-12-02 19:01:14"
+  },
+  {
+    "id": "128754643",
+    "name": "Backend Team Lead Java",
+    "url": "https://hh.ru/vacancy/128754643",
+    "company": "Дробинин Игорь Игоревич",
+    "company_url": "https://hh.ru/employer/11821063",
+    "salary_from": 800000,
+    "salary_to": 1000000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "Более 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт <highlighttext>java</highlighttext> 11-19 от 5 лет (Core, Collections, Multithreading). Желание вырасти в лида команды. Важно!! опыт создания проектов без...",
+      "responsibility": "Разработка и поддержка программного обеспечения, включая высоконагруженные проекты и цифровые продукты в сфере финансовых технологий. - Работа с микросервисной архитектурой и..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-15 14:59:10"
+  },
+  {
+    "id": "128985038",
+    "name": "Java-разработчик (Инвестиционное направление)",
+    "url": "https://hh.ru/vacancy/128985038",
+    "company": "РСХБ-Интех",
+    "company_url": "https://hh.ru/employer/3131901",
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт разработки и уверенное знание <highlighttext>Java</highlighttext> 8+. Опыт разработки и уверенное знание Spring Framework (Spring Core, Spring Boot, Spring...",
+      "responsibility": "Разработка и поддержка микросервисов в рамках продуктовой кросс-функциональной команды. Активное взаимодействие с владельцем продукта, аналитиками, инженерами по обеспечению качества..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-23 17:39:50"
+  },
+  {
+    "id": "128606781",
+    "name": "Java-разработчик",
+    "url": "https://hh.ru/vacancy/128606781",
+    "company": "Алексеев Александр Андреевич",
+    "company_url": "https://hh.ru/employer/11908013",
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Уверенное знание <highlighttext>Java</highlighttext> Core: ООП, коллекции, исключения, потоки, основы многопоточности. Обязательный опыт работы со Spring: Учебные проекты, bootstrap-приложения, pet...",
+      "responsibility": "Разработка и поддержка серверной логики приложения. Создание REST API на базе Spring Boot. Работа с БД (PostgreSQL/MySQL): написание запросов..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-10 09:15:15"
+  },
+  {
+    "id": "128529222",
+    "name": "Java разработчик",
+    "url": "https://hh.ru/vacancy/128529222",
+    "company": "ВТБ Капитал",
+    "company_url": "https://hh.ru/employer/200512",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт отладки и решения проблем (troubleshooting) <highlighttext>Java</highlighttext>-приложений. Понимание принципов многопоточного программирования (multithreading) в <highlighttext>Java</highlighttext>. Понимание жизненного цикла разработки программного...",
+      "responsibility": "Выполнение задач по репортингу. Настройка отчетности для бэкофиса через кастомизацию Калипсо. Интеграция с системами изменения формата документации и отчетности. "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-08 12:21:21"
+  },
+  {
+    "id": "128836161",
+    "name": "Junior Java разработчик",
+    "url": "https://hh.ru/vacancy/128836161",
+    "company": "БПС Инновационные Программные Решения",
+    "company_url": "https://hh.ru/employer/2722",
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Уверенное знание <highlighttext>Java</highlighttext> 8, включая: Функциональные интерфейсы и лямбда-выражения. Многопоточность. Работу с Socket и ServerSocket, понимание принципов клиент-серверной...",
+      "responsibility": "Разработка и сопровождение графического интерфейса (GUI) для конфигурации тестов и контроля их выполнения, включающего следующий функционал: Управление тестами. "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-17 16:38:54"
+  },
+  {
+    "id": "128484577",
+    "name": "Java-разработчик",
+    "url": "https://hh.ru/vacancy/128484577",
+    "company": "SmartyHR",
+    "company_url": "https://hh.ru/employer/5708649",
+    "salary_from": 200000,
+    "salary_to": 250000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "опыт разработки от 3ех лет на <highlighttext>Java</highlighttext> 11+ (предпочтительно 17/21). - оконченное высшее образование. - практическое владение Spring Boot...",
+      "responsibility": "разработка и поддержка сервисов на <highlighttext>Java</highlighttext> 17/21 с использованием Spring Boot. - реализация бизнес-логики для производственных процессов. - "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-05 14:55:42"
+  },
+  {
+    "id": "127153511",
+    "name": "QA Engineer/Специалист по тестированию",
+    "url": "https://hh.ru/vacancy/127153511",
+    "company": "РОСЭЛТОРГ",
+    "company_url": "https://hh.ru/employer/100424",
+    "salary_from": 120000,
+    "salary_to": 120000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "опыт тестирования с использованием API запросов от 3х мес. - базовые знания языка <highlighttext>java</highlighttext> и инструмента selenium (опционально, но желательно). - ",
+      "responsibility": "Выполнять задачи по тестированию доработок программного обеспечения и нового функционала системы на тестовых стендах. Осуществлять регрессионное тестирование программного обеспечения. "
+    },
+    "area": "Чебоксары",
+    "published_at": "2025-12-08 14:27:08"
+  },
+  {
+    "id": "129216068",
+    "name": "Reverse engineer (Middle)",
+    "url": "https://hh.ru/vacancy/129216068",
+    "company": "Диплей",
+    "company_url": "https://hh.ru/employer/4914081",
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Знание языков программирования / наличие опыта разработки (C/C++, C#, Python, <highlighttext>Java</highlighttext>, Lua, Javascript). Знакомство с движками cocos-2d, unity. ",
+      "responsibility": "Выстроили систему взаимодействия — никаких бесконечных чатов в ТГ. Работаем через онлайн-сервис управления проектами и корпоративный мессенджер с настроенной картой..."
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2026-01-07 21:03:12"
+  },
+  {
+    "id": "129163337",
+    "name": "Технический писатель",
+    "url": "https://hh.ru/vacancy/129163337",
+    "company": "WMT",
+    "company_url": "https://hh.ru/employer/4334427",
+    "salary_from": 80000,
+    "salary_to": 150000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Знание основ программирования (чтение кода на Python/<highlighttext>Java</highlighttext>/JavaScript) или работы с командной строкой. Опыт создания скринкастов, видео-инструкций или...",
+      "responsibility": null
+    },
+    "area": "Казань",
+    "published_at": "2025-12-30 13:30:58"
+  },
+  {
+    "id": "127768522",
+    "name": "Java-разработчик",
+    "url": "https://hh.ru/vacancy/127768522",
+    "company": "Снэп АйТи",
+    "company_url": "https://hh.ru/employer/10842295",
+    "salary_from": 240000,
+    "salary_to": 260000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт работы с <highlighttext>java</highlighttext> от 4 лет. Уверенное знание <highlighttext>Java</highlighttext> SE 8+, Spring Boot Spring Framework (Core, Web, AOP...",
+      "responsibility": "Проектирование программных модулей на <highlighttext>Java</highlighttext>, разработка микросервисов. Разработка тестов на свой код. Поиск и устранение ошибок в коде. "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-15 10:37:47"
+  },
+  {
+    "id": "127909835",
+    "name": "DevOps - инженер",
+    "url": "https://hh.ru/vacancy/127909835",
+    "company": "СберЛизинг",
+    "company_url": "https://hh.ru/employer/24209",
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "<highlighttext>Java</highlighttext> SE (Spring, Hibernate). Groovy, Kotlin. Hashicorp vault. SQL, P/SQL. Linux, bash. Dynatrace, Prometheus, InfluxDB, Grafana. ELK. Kafka. Ceph.",
+      "responsibility": "Разрабатывать и сопровождать Jenkins Pipeline скрипты и Shared Library (Groovy). Разрабатывать и сопровождать Ansible скрипты. Сопровождать и развивать процессы автоматизированного..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-16 16:33:53"
+  },
+  {
+    "id": "128838577",
+    "name": "QA Engineer",
+    "url": "https://hh.ru/vacancy/128838577",
+    "company": "CodeInside",
+    "company_url": "https://hh.ru/employer/1096944",
+    "salary_to": 100000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Чтобы быть успешным в этой роли потребуется: Опыт с функциональным и интеграционном тестированием. Понимание работы инструментов разработчика в браузере. ",
+      "responsibility": "Развитую корпоративную культуру (внутренние митапы, праздники, совместные выезды и др.). Реферальная программа."
+    },
+    "area": "Пенза",
+    "published_at": "2025-12-17 17:30:42"
+  },
+  {
+    "id": "128783419",
+    "name": "QA Engineer (middle)",
+    "url": "https://hh.ru/vacancy/128783419",
+    "company": "Клируэй Текнолоджис",
+    "company_url": "https://hh.ru/employer/1137609",
+    "salary_from": 130000,
+    "salary_to": 180000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Готовность к инновациям и постоянному профессиональному росту. Ответственность за итоговое качество продукта и готовность принимать решения. Желание развиваться до Fullstack...",
+      "responsibility": "Выполнять все виды тестирование: smoke, регресс, новая функциональность, повторное тестирование, участие в ПМИ\\ПСИ и тестирование требований. Вести тестовую документацию..."
+    },
+    "area": "Москва",
+    "published_at": "2026-01-06 13:24:05"
+  },
+  {
+    "id": "128940902",
+    "name": "Младший программист",
+    "url": "https://hh.ru/vacancy/128940902",
+    "company": "ДНК-Технология",
+    "company_url": "https://hh.ru/employer/151506",
+    "salary_from": 70000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт коммерческой разработки крайне желателен (<highlighttext>Java</highlighttext>, Spring Boot, Vue3, PostgreSQL). Понимание принципов ООП, клиент-серверной архитектуры, REST API. ",
+      "responsibility": "Участвовать в разработке и поддержке веб-приложений на <highlighttext>Java</highlighttext> (Spring Boot) и Vue3. Работать с базой данных PostgreSQL: проектировать..."
+    },
+    "area": "Ярославль",
+    "published_at": "2025-12-22 10:29:39"
+  },
+  {
+    "id": "128367319",
+    "name": "Java-разработчик",
+    "url": "https://hh.ru/vacancy/128367319",
+    "company": "РостДжоб",
+    "company_url": "https://hh.ru/employer/5167287",
+    "salary_from": 245000,
+    "salary_to": 246000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Знание языка <highlighttext>java</highlighttext>. БД mongoDb и msSQL. Опыт работы с Yandex Cloud. В приоритете будут рассмотрены кандидаты: fullstack с возможностью...",
+      "responsibility": "Заказчик - международный ритейлер строительных материалов и товаров для дома. Требуется разработчик в команду \"Управление контентом и предложением\". Вместе с командой..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-03 10:48:10"
+  },
+  {
+    "id": "128954748",
+    "name": "Младший разработчик low-code платформы GreenData (стажер)",
+    "url": "https://hh.ru/vacancy/128954748",
+    "company": "Nobilis.Team",
+    "company_url": "https://hh.ru/employer/3304125",
+    "salary_from": 25000,
+    "salary_to": 40000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Знакомство с любым современным ООП-языком программирования (приоритетными являются <highlighttext>Java</highlighttext> или Groovy). Знание основ реляционных СУБД. Знания SQL. ",
+      "responsibility": "Разработка экранных форм и логики с использованием инструментов low-code платформы GreenData по требованиям заказчика. Настройка компонентов системы. "
+    },
+    "area": "Рязань",
+    "published_at": "2025-12-22 15:36:23"
+  },
+  {
+    "id": "129044552",
+    "name": "Java разработчик (middle)",
+    "url": "https://hh.ru/vacancy/129044552",
+    "company": "Цифра",
+    "company_url": "https://hh.ru/employer/1807453",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт коммерческой разработки на <highlighttext>Java</highlighttext> от 3 лет (Spring/Spring Boot). Уверенное знание <highlighttext>Java</highlighttext> Core (коллекции, исключения, многопоточность). ",
+      "responsibility": "Разрабатывать новые микросервисы для банковских продуктов и внутренних систем. Дорабатывать и оптимизировать существующие микросервисы. Участвовать в проектировании API и интеграций..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-25 18:36:57"
+  },
+  {
+    "id": "128487818",
+    "name": "Разработчик/программист встраиваемых систем",
+    "url": "https://hh.ru/vacancy/128487818",
+    "company": "МПО Металлист",
+    "company_url": "https://hh.ru/employer/1847176",
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Будет плюсом знание: - Опыт разработки медицинских изделий. - Опыт работы с OTA, BMS, энергоэффективными устройствами. - Опыт работы с Python, <highlighttext>Java</highlighttext>, Kotlin...",
+      "responsibility": "Анализ требований заказчика. - Участие в разработке ПО микропроцессорных устройств для протезов верхних и нижних конечностей. - Взаимодействие со схемотехниками, конструкторами и..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-05 15:54:50"
+  },
+  {
+    "id": "129217031",
+    "name": "Разработчик приложения для телефона",
+    "url": "https://hh.ru/vacancy/129217031",
+    "company": "БКС",
+    "company_url": "https://hh.ru/employer/9447570",
+    "salary_from": 50000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Проектная работа",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт коммерческой разработки мобильных приложений от 3 лет. Уверенное владение современными языками и фреймворками (Swift, Kotlin, Flutter, React Native и...",
+      "responsibility": "Разработка мобильного приложения с нуля (iOS/Android — по согласованию). Проектирование архитектуры и пользовательского интерфейса. Интеграция необходимых функций и сервисов. "
+    },
+    "area": "Екатеринбург",
+    "published_at": "2026-01-08 05:19:11"
+  },
+  {
+    "id": "129110487",
+    "name": "Java разработчик / Java Developer",
+    "url": "https://hh.ru/vacancy/129110487",
+    "company": "Кадровое агентство HireWay",
+    "company_url": "https://hh.ru/employer/11774774",
+    "salary_from": 110000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Базовое понимание архитектуры клиент-серверных приложений. - Знание основных принципов ООП и паттернов проектирования. - Опыт работы с REST API. - ",
+      "responsibility": "Участие в проектировании, разработке и оптимизации кода. - Интеграция с backend-сервисами. - Участие в код-ревью и совместной разработке с более..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-27 17:37:20"
+  },
+  {
+    "id": "128391949",
+    "name": "Аналитик/технический писатель",
+    "url": "https://hh.ru/vacancy/128391949",
+    "company": "АСТ Капитал",
+    "company_url": "https://hh.ru/employer/11538765",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Умение читать и понимать код (например, SQL, JSON/XML, базовые конструкции Python/<highlighttext>Java</highlighttext>) будет огромным плюсом. Понимание основ тестирования ПО. ",
+      "responsibility": "Свободу принятия решений в рамках выполнения задач аналитика и технического писателя – сбор и формализация требований, разработка и валидация технической документации. "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-03 16:55:34"
+  },
+  {
+    "id": "128862977",
+    "name": "Начинающий специалист ИТ",
+    "url": "https://hh.ru/vacancy/128862977",
+    "company": "X5 Tech",
+    "company_url": "https://hh.ru/employer/9352463",
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Уверенно владеешь персональным компьютером, грамотно используешь офисное и специализированное ПО. Готов к обучению и погружению в новые процессы в сфере...",
+      "responsibility": "Выполнять задачи по обработке обращений от пользователей, размещаемые во внутренних системах или направляемые по корпоративной электронной почте. Анализировать возникающие проблемы..."
+    },
+    "area": "Ижевск",
+    "published_at": "2025-12-18 12:39:25"
+  },
+  {
+    "id": "128769948",
+    "name": "Веб-разработчик",
+    "url": "https://hh.ru/vacancy/128769948",
+    "company": "Уральский Филиал ФГБУ РосНИИВХ (Уралниивх)",
+    "company_url": "https://hh.ru/employer/9218862",
+    "salary_from": 55000,
+    "salary_to": 65000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Знание ключевых технологии: Frontend: React (Redux, React Hooks, React Router), Vue.js (Composition API, Vue Router, Pinia), TypeScript. Backend: Node.js (Express.js...",
+      "responsibility": "Поддержка и доработка существующих сайтов. Верстка сайтов по дизайн-макетам. Подключение свёрстанных шаблонов к системе управления сайтом. Настройка функционала системы..."
+    },
+    "area": "Екатеринбург",
+    "published_at": "2025-12-16 08:43:21"
+  },
+  {
+    "id": "128794968",
+    "name": "Технический директор (CTO)",
+    "url": "https://hh.ru/vacancy/128794968",
+    "company": "Wanted",
+    "company_url": "https://hh.ru/employer/5174849",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт работы с высоконагруженными системами и финтех-/enterprise-продуктами. Kotlin — основной язык. PHP, <highlighttext>Java</highlighttext> — как плюс. Микросервисная архитектура, CI/CD...",
+      "responsibility": "Формирование и развитие технологической стратегии финтех-продуктов. Принятие ключевых архитектурных решений (mobile, web, backend). Управление инженерными и продуктовыми командами end..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-16 18:00:00"
+  },
+  {
+    "id": "128775488",
+    "name": "Middle QA engineer",
+    "url": "https://hh.ru/vacancy/128775488",
+    "company": "РобоФинанс",
+    "company_url": "https://hh.ru/employer/2716012",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "SQL на уровне чтения данных. Будет плюсом: Опыт автоматизации тестирования (<highlighttext>Java</highlighttext>/JS/Kotlin/Python). Желание брать ответственность за свою деятельность...",
+      "responsibility": "Функциональное тестирование фич. Тестирование API, интеграций и backend-логики. Формирование и оптимизация regression-пака. Участие в 3 Amigos и анализе..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-16 10:38:18"
+  },
+  {
+    "id": "129223684",
+    "name": "Senior Android System Developer",
+    "url": "https://hh.ru/vacancy/129223684",
+    "company": "Future Focus",
+    "company_url": "https://hh.ru/employer/11542618",
+    "salary_from": 3000,
+    "salary_to": 5000,
+    "salary_currency": "USD",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "...и долговременно работающих фоновых компонентов: <highlighttext>Java</highlighttext>, Kotlin. Опыт использования Android accessibility. Опыт разработки Android APK: <highlighttext>Java</highlighttext>, Kotlin. Опыт работы и...",
+      "responsibility": "Проектировать и разрабатывать фоновые сервисы и долговременно работающие агенты под Android. Обеспечивать непрерывное фоновые выполнения сервисов. Проектировать и разрабатывать apk..."
+    },
+    "area": "Москва",
+    "published_at": "2026-01-08 13:47:58"
+  },
+  {
+    "id": "128367318",
+    "name": "Junior Low-code Разработчик / Аналитик",
+    "url": "https://hh.ru/vacancy/128367318",
+    "company": "DBI",
+    "company_url": "https://hh.ru/employer/77301",
+    "salary_from": 45000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Базовый навык программирования на языке высокого уровня (JS, <highlighttext>Java</highlighttext>, Python и т.п.). Аналитический склад ума. Желание решать проблему, а...",
+      "responsibility": "Создавать и дорабатывать процессы по ТЗ. Осуществлять функциональную и техническую поддержку пользователей. Собирать требования. Создавать ТЗ. Проводить встречи, фиксировать результаты."
+    },
+    "area": "Ростов-на-Дону",
+    "published_at": "2025-12-03 10:48:09"
+  },
+  {
+    "id": "123905624",
+    "name": "Руководитель ИТ отдела (Розничная торговля)",
+    "url": "https://hh.ru/vacancy/123905624",
+    "company": "МосТАБАК",
+    "company_url": "https://hh.ru/employer/5978106",
+    "salary_from": 500000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "Более 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Глубокое понимание языков программирования 1С, Python, <highlighttext>Java</highlighttext>. Успешный опыт настройки, технического обслуживания и сопровождения: 1С (УТ, ЗУП, БУХ...",
+      "responsibility": "Организация разработки и реализации технологической стратегии компании в соответствии с бизнес-целями и бизнес-процессами. Внедрение передовых ИТ технологий. "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-30 18:31:02"
+  },
+  {
+    "id": "128882083",
+    "name": "QA Engineer",
+    "url": "https://hh.ru/vacancy/128882083",
+    "company": "Karuna",
+    "company_url": "https://hh.ru/employer/4609253",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Знания о работе с git. Опыт \"менторства\" младших коллег. Знакомство с языком <highlighttext>JAVA</highlighttext>. Умение работать с командной строкой. ",
+      "responsibility": "Проводить функциональное, регрессионное, интеграционное тестирование. Разрабатывать и поддерживать тестовую документацию (тест-кейсы, тест-планы, чек-листы) в Allure Test Ops. "
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2025-12-18 19:10:21"
+  },
+  {
+    "id": "128373040",
+    "name": "Backend-разработчик (Java)",
+    "url": "https://hh.ru/vacancy/128373040",
+    "company": "DM Solutions",
+    "company_url": "https://hh.ru/employer/1423776",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт коммерческой разработки на <highlighttext>Java</highlighttext> 17+ (от 4 лет), хорошее знание Spring Framework. Опыт работы с различными базами данных...",
+      "responsibility": "Разработка ролевой модели доступа (RBAC/ABAC) и политик безопасности. Реализация бизнес-логики и алгоритмов продукта. Интеграция с внешними сервисами и..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-03 12:06:40"
+  },
+  {
+    "id": "127701633",
+    "name": "Senior Java Разработчик",
+    "url": "https://hh.ru/vacancy/127701633",
+    "company": "Лэтуаль Диджитал",
+    "company_url": "https://hh.ru/employer/5333428",
+    "salary_from": 400000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Знаниями в области разработки высоконагруженных систем на платформе <highlighttext>Java</highlighttext>: многопоточность, коллекции, распределенные транзакции, и тд. Знаниями в компонентных <highlighttext>Java</highlighttext> frameworks...",
+      "responsibility": "Участие в разработке новых фич и проектов в ландшафте цифровой коммерческой платформы ЛЭТУАЛЬ."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-11 15:26:26"
+  },
+  {
+    "id": "128417601",
+    "name": "Стажер-аналитик 1С",
+    "url": "https://hh.ru/vacancy/128417601",
+    "company": "ПитерСофт",
+    "company_url": "https://hh.ru/employer/163541",
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Знание основ алгоритмизации и программирования. Владение на базовом уровне одним из современных языков программирования (Python, Ruby, <highlighttext>Java</highlighttext>, C++, etc). ",
+      "responsibility": "Изучение программных продуктов 1С. Моделирование бизнес-процессов предприятия. Составлять запросы, разрабатывать отчеты и печатные формы. Написание технической документации."
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2026-01-06 10:03:05"
+  },
+  {
+    "id": "128866445",
+    "name": "Инженер по нагрузочному тестированию (ученик/стажер)",
+    "url": "https://hh.ru/vacancy/128866445",
+    "company": "Bell Integrator",
+    "company_url": "https://hh.ru/employer/6189",
+    "salary_to": 50000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Преимущества программы: Законченное высшее образование. Знание <highlighttext>Java</highlighttext> Core. Знание SQL на уровне Select/Join/GroupBy. Умение четко и грамотно формулировать...",
+      "responsibility": "Научитесь анализировать документации, работать со статистикой и базами данных, разрабатывать скрипты, проводить тесты, писать отчеты и документацию, разрабатывать заглушки, эмуляторы..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-18 13:54:51"
+  },
+  {
+    "id": "128366774",
+    "name": "Стажер-разработчик Java",
+    "url": "https://hh.ru/vacancy/128366774",
+    "company": "KODE",
+    "company_url": "https://hh.ru/employer/1407093",
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Умение грамотно излагать свои мысли, как устно, так и письменно. Базовые знания <highlighttext>Java</highlighttext> (8+) - синтаксис, ООП, коллекции, исключения. ",
+      "responsibility": "Изучать процессы разработки на примере реальной команды: участвовать во встречах, взаимодействовать с разработчиками и другими ролями в команде. "
+    },
+    "area": "Калининград",
+    "published_at": "2025-12-03 10:39:19"
+  },
+  {
+    "id": "129064734",
+    "name": "Системный администратор/инженер Linux",
+    "url": "https://hh.ru/vacancy/129064734",
+    "company": "Netris",
+    "company_url": "https://hh.ru/employer/42000",
+    "salary_to": 240750,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Умение писать на Python. Навыки разработки и/или отладки на <highlighttext>Java</highlighttext>/C++/JavaScript/Go. Опыт работы с системами виртуализации (VMware). ",
+      "responsibility": "Администрирование Linux (Ubuntu, RedOS, Astra и др.), включая тонкую настройку и работу с высокими нагрузками. Администрирование Nginx, <highlighttext>Java</highlighttext>-сервисов, MariaDB..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-26 10:32:47"
+  },
+  {
+    "id": "128763437",
+    "name": "Java-разработчик",
+    "url": "https://hh.ru/vacancy/128763437",
+    "company": "Удовиченко Анастасия Александровна",
+    "company_url": "https://hh.ru/employer/12104592",
+    "salary_from": 75000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Уверенное владение <highlighttext>Java</highlighttext>. Опыт работы с GIT. Понимание принципов Spring и основы работы с Docker. Знание Kotlin будет плюсом. ",
+      "responsibility": null
+    },
+    "area": "Краснодар",
+    "published_at": "2025-12-15 19:10:55"
+  },
+  {
+    "id": "128229893",
+    "name": "Full-Stack разработчик python/js/web",
+    "url": "https://hh.ru/vacancy/128229893",
+    "company": "NorthCode",
+    "company_url": "https://hh.ru/employer/12385407",
+    "salary_from": 65000,
+    "salary_to": 100000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Студия разработки и автоматизации NorthCode. Ищем full-stack разработчика, который готов расти вместе с нами. Главное ответственность, желание учиться и...",
+      "responsibility": "Разрабатывать веб-проекты, ботов, мини-приложения. Поддерживать текущие сервисы и улучшать код. Работать с API и базами данных. "
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2025-12-01 02:02:36"
+  },
+  {
+    "id": "123934443",
+    "name": "Team lead developer/Руководитель команды",
+    "url": "https://hh.ru/vacancy/123934443",
+    "company": "Доксинбокс",
+    "company_url": "https://hh.ru/employer/2769379",
+    "salary_from": 500000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "Более 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт управления кросс-функциональной командой разработки (DEV, QA). Глубокая экспертиза в <highlighttext>Java</highlighttext> и современных фреймворках. Опыт проектирования архитектуры и работы...",
+      "responsibility": "Руководить кросс-функциональной командой (разработчики, QA). Формировать и развивать команду: найм, адаптация, развитие, 1:1, ИПР. Достигать продуктовых целей и..."
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2025-12-15 12:23:47"
+  },
+  {
+    "id": "128943636",
+    "name": "C# / Java-разработчик",
+    "url": "https://hh.ru/vacancy/128943636",
+    "company": "Беляева Анастасия Александровна",
+    "company_url": "https://hh.ru/employer/10428060",
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт интеграции ПО с банковским оборудованием (кассеты, кардридеры, купюроприемники, дисплеи, пинпады и т.д.). Понимание архитектуры и протоколов обмена данными...",
+      "responsibility": "NDC (NCR Direct Connection). EMV (Europay, MasterCard, Visa). XFS (CEN/XFS – стандарт взаимодействия с банковским оборудованием)."
+    },
+    "area": "Челябинск",
+    "published_at": "2025-12-22 11:26:22"
+  },
+  {
+    "id": "129159656",
+    "name": "Java бэкенд разработчик/ Java backend developer",
+    "url": "https://hh.ru/vacancy/129159656",
+    "company": "Марс",
+    "company_url": "https://hh.ru/employer/205",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Есть коммерческий опыт разработки наJava(Spring) от 3 лет. Есть хороший опыт работы с базами данных, уверенное владение SQL, а...",
+      "responsibility": "Обсуждать требования и участвовать в планировании развития продукта. ПроектироватьAPI, интеграций, баз данных. Взаимодействовать с кросс‑функциональными командами. Разрабатывать серверную логики..."
+    },
+    "area": "Москва",
+    "published_at": "2026-01-08 11:23:27"
+  },
+  {
+    "id": "120854537",
+    "name": "Data analyst / Аналитик данных",
+    "url": "https://hh.ru/vacancy/120854537",
+    "company": "X5 Tech",
+    "company_url": "https://hh.ru/employer/9352463",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт работы по профилю от 3 лет. Обмен опытом через cообщества: 12 технических комьюнити от <highlighttext>java</highlighttext> до devops.",
+      "responsibility": null
+    },
+    "area": "Москва",
+    "published_at": "2026-01-05 19:25:22"
+  },
+  {
+    "id": "128502963",
+    "name": "Java-разработчик",
+    "url": "https://hh.ru/vacancy/128502963",
+    "company": "Bgstaff",
+    "company_url": "https://hh.ru/employer/1370946",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Требования: Опыт работы с <highlighttext>java</highlighttext> от 3 лет. Уверенные знания основных современных концепций и принципов разработки на платформе <highlighttext>Java</highlighttext>. ",
+      "responsibility": "Оформление по ИП с нашей поддержкой. Несколько проектов на выбор. Попадите на бенч и получайте предложения по проектам."
+    },
+    "area": "Казань",
+    "published_at": "2025-12-07 07:37:58"
+  },
+  {
+    "id": "128146356",
+    "name": "Тестировщик",
+    "url": "https://hh.ru/vacancy/128146356",
+    "company": "Альта Виа",
+    "company_url": "https://hh.ru/employer/1344997",
+    "salary_from": 200000,
+    "salary_to": 200000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Умение проектировать тест-кейсы, тест-планы, чек-листы. Навыки автоматизации тестирования (<highlighttext>Java</highlighttext> + фреймворки: JUnit/TestNG, RestAssured, Selenium). ",
+      "responsibility": "Анализ требований: изучение технических заданий, спецификаций на предмет полноты, понятности, непротиворечивости и тестируемости. Создание тестовой документации: написание сценариев тестирования (тест..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-04 23:42:30"
+  },
+  {
+    "id": "128431645",
+    "name": "Java Developer",
+    "url": "https://hh.ru/vacancy/128431645",
+    "company": "Аркадия",
+    "company_url": "https://hh.ru/employer/208902",
+    "experience": "Более 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыта коммерческой разработки на <highlighttext>Java</highlighttext> — от 5 лет. Опыта работы со Spring Framework и Spring Boot. Уверенного владения <highlighttext>Java</highlighttext> EE...",
+      "responsibility": "Разработка шлюзов, адаптеров и API к сторонним билетным кассам (покупка, возвраты, изменения, уведомления и т.д.)."
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2025-12-04 13:43:18"
+  },
+  {
+    "id": "120230311",
+    "name": "Младший разработчик",
+    "url": "https://hh.ru/vacancy/120230311",
+    "company": "Бизнес Технологии",
+    "company_url": "https://hh.ru/employer/14809",
+    "salary_from": 60000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Понимания принципов объектно-ориентированного программирования, знание одного или нескольких языков высокого уровня (C++, <highlighttext>java</highlighttext>, pascal). Ответственность, самостоятельность, инициативность. ",
+      "responsibility": null
+    },
+    "area": "Пермь",
+    "published_at": "2026-01-06 13:48:57"
+  },
+  {
+    "id": "117878777",
+    "name": "Java-Разработчик",
+    "url": "https://hh.ru/vacancy/117878777",
+    "company": "Цифровые привычки",
+    "company_url": "https://hh.ru/employer/3280416",
+    "salary_to": 250000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт разработки на <highlighttext>java</highlighttext> 17 от 3 лет. Опыт работы с jpa и postgresql/jdbc. Опыт работы со kafka, quartz...",
+      "responsibility": "Написание кода. Написание модульных тестов. Участие в планировании, проектировании, code review."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-01 17:00:00"
+  },
+  {
+    "id": "128756108",
+    "name": "Разработчик JavaScript React.js",
+    "url": "https://hh.ru/vacancy/128756108",
+    "company": "Devs Universe",
+    "company_url": "https://hh.ru/employer/9022392",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Будет плюсом: Опыт в Node.js или Asp.Net/<highlighttext>Java</highlighttext> Spring. Опыт/понимание WebSocket. Опыт работы по полноценному Scrum. Знание SOAP. ",
+      "responsibility": "Поддержка в подготовке к сертификации."
+    },
+    "area": "Воронеж",
+    "published_at": "2025-12-15 15:31:29"
+  },
+  {
+    "id": "128748671",
+    "name": "Разработчик Backend (Java|Go)",
+    "url": "https://hh.ru/vacancy/128748671",
+    "company": "DM Solutions",
+    "company_url": "https://hh.ru/employer/1423776",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Понимание принципов CAP-теоремы, eventual consistency, sharding, partitioning, replication. Навыки анализа и оптимизации I/O нагрузки, расчёта IOPS и Throughput...",
+      "responsibility": "Архитектура и производительность. Базы данных. Быстрый процесс подбора: интервью с HR → техническое собеседование → встреча с нанимающим менеджером → проверка СБ → оффер. "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-15 13:21:46"
+  },
+  {
+    "id": "42636573",
+    "name": "Backend-разработчик Kotlin/Java (junior)",
+    "url": "https://hh.ru/vacancy/42636573",
+    "company": "Биллинговый центр",
+    "company_url": "https://hh.ru/employer/4166788",
+    "salary_from": 60000,
+    "salary_to": 80000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Какой-либо опыт разработки на Kotlin или опыт разработки серверных приложений на <highlighttext>Java</highlighttext> и Spring Framework (Spring MVC, Spring Security...",
+      "responsibility": "Профессиональная разработка бэкэнда корпоративных информационных систем и веб-сервисов на современном стеке технологий. Возможность обучения, профессионального развития и карьерного роста. "
+    },
+    "area": "Барнаул",
+    "published_at": "2025-12-18 10:57:49"
+  },
+  {
+    "id": "126958302",
+    "name": "QA инженер",
+    "url": "https://hh.ru/vacancy/126958302",
+    "company": "АТОЛ, группа компаний",
+    "company_url": "https://hh.ru/employer/3343",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Навыки работы с исходным кодом на уровне чтения (javascript/<highlighttext>java</highlighttext>). Опыт работы с одной из систем управления тестирования (TestRails, TestLink...",
+      "responsibility": "Тестирование платежных терминалов. Тестирование личных кабинетов. Разработка тест-кейсов. Разработка тест-ранов. Разбор инцидентов на 3й линии."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-22 09:18:38"
+  },
+  {
+    "id": "128664374",
+    "name": "Системный администратор Linux",
+    "url": "https://hh.ru/vacancy/128664374",
+    "company": "Кронверк Лаб",
+    "company_url": "https://hh.ru/employer/2979340",
+    "salary_from": 120000,
+    "salary_to": 250000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "...Python, Go, <highlighttext>Java</highlighttext>). Опыт сопровождения геоинформационных систем. Понимание работы приложений написанных на <highlighttext>Java</highlighttext> (настройка запуска, мониторинг, умение читать <highlighttext>Java</highlighttext> логи...",
+      "responsibility": "Администрирование и поддержка информационных систем (микросервисы, WEB приложения, системы управления инфраструктурой) с уровня гостевой ОС и выше. Мониторинг работы сервисов..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-11 11:59:49"
+  },
+  {
+    "id": "129029576",
+    "name": "Java Developer (middle)",
+    "url": "https://hh.ru/vacancy/129029576",
+    "company": "Квартплата 24",
+    "company_url": "https://hh.ru/employer/968814",
+    "salary_from": 100000,
+    "salary_to": 200000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Владение принципами ООП и SOLID и умение их применять. Уверенное знание <highlighttext>Java</highlighttext> 17+, опыт промышленной разработки не менее 3...",
+      "responsibility": "Биллинговые системы. Системы и технологии процессинга платежей. Системы аналитики. Интеграции с банками и государственными информационными системами. Разработка нового функционала серверной..."
+    },
+    "area": "Тольятти",
+    "published_at": "2025-12-25 10:58:21"
+  },
+  {
+    "id": "128636694",
+    "name": "Junior ITSM Специалист (разработчик)",
+    "url": "https://hh.ru/vacancy/128636694",
+    "company": "DBI",
+    "company_url": "https://hh.ru/employer/77301",
+    "salary_from": 45000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Умение работать и находить информацию самостоятельно. Знание других языков программирования (Python, <highlighttext>Java</highlighttext> и др.). Опыт работы или знание ITSM-систем...",
+      "responsibility": "Пройти внутреннее обучение. Участвовать в поддержке и настройке ITSM-систем. Разрабатывать и поддерживать пользовательские скрипты и отчеты. Участвовать в проектных..."
+    },
+    "area": "Ростов-на-Дону",
+    "published_at": "2025-12-10 17:14:58"
+  },
+  {
+    "id": "128545400",
+    "name": "Младший Java-разработчик (Junior Java Developer)",
+    "url": "https://hh.ru/vacancy/128545400",
+    "company": "Панина Анастасия Александровна",
+    "company_url": "https://hh.ru/employer/5995606",
+    "salary_from": 70000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Ожидания от кандидата: Обязательные знания: <highlighttext>Java</highlighttext> 8+. Spring. SQL, PostgreSQL. JPA, Hibernate. Apache Kafka. JUnit, Jupiter. Будет плюсом: Опыт...",
+      "responsibility": "Работа с Keycloak."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-08 17:29:29"
+  },
+  {
+    "id": "128765080",
+    "name": "Backend-разработчик",
+    "url": "https://hh.ru/vacancy/128765080",
+    "company": "CLICKLEAD",
+    "company_url": "https://hh.ru/employer/4525885",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт коммерческой разработки на <highlighttext>Java</highlighttext> или Kotlin от 3–4 лет. Опыт работы с высоконагруженными системами, а именно с платёжными...",
+      "responsibility": "Участие в проектировании архитектуры. Написание технической документации. <highlighttext>Java</highlighttext>, Kotlin. DB: PostgreSQL, CockroachDB, ClickHouse. Queues: Kafka. CI/CD: Docker, Kubernetes, ArgoCD. "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-15 23:25:36"
+  },
+  {
+    "id": "129037100",
+    "name": "Тестировщик ручной/тестировщик автоматизатор",
+    "url": "https://hh.ru/vacancy/129037100",
+    "company": "ЗащитаИнфоТранс, ФГУП",
+    "company_url": "https://hh.ru/employer/116378",
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Умение написать чек-лист/тест-кейсы для функционала, покрываемого автотестами. Знание <highlighttext>Java</highlighttext> и опыт написания автотестов. Опыт работы с инструментами...",
+      "responsibility": "Ручное функциональное тестирование приложений (web, mobile, desktop). Тестирование API и микросервисов. Анализ требований к ИС, подготовка тестовых данных. "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-25 14:00:19"
+  },
+  {
+    "id": "128961602",
+    "name": "Fullstack-разработчик",
+    "url": "https://hh.ru/vacancy/128961602",
+    "company": "Волкова Анастасия",
+    "company_url": "https://hh.ru/employer/12509993",
+    "salary_from": 60000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт разработки на TypeScript и/или <highlighttext>Java</highlighttext> и/или Kotlin. Понимание принципов веб-разработки (HTTP, REST, клиент–сервер). ",
+      "responsibility": "Разработка и поддержка веб-приложений (frontend + backend). Реализация нового функционала и доработка существующего. Работа с базами данных (проектирование, запросы..."
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2025-12-22 21:49:21"
+  },
+  {
+    "id": "128513369",
+    "name": "Программист-стажер 1С",
+    "url": "https://hh.ru/vacancy/128513369",
+    "company": "РС Консалт",
+    "company_url": "https://hh.ru/employer/1453962",
+    "salary_from": 50000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Техническое или математическое образование (возможно неоконченное). Серьезное желание научиться/усовершенствоваться программированию на 1С. Знание что такое БД в теории...",
+      "responsibility": "Соображать в математике. Был замеченным в программировании на <highlighttext>Java</highlighttext>, С++, #NET, Python и т.п."
+    },
+    "area": "Омск",
+    "published_at": "2026-01-02 11:51:57"
+  },
+  {
+    "id": "128839372",
+    "name": "Rust developer (API)",
+    "url": "https://hh.ru/vacancy/128839372",
+    "company": "Hi, Rockits!",
+    "company_url": "https://hh.ru/employer/1111058",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт с системными языками (Go, C++, <highlighttext>Java</highlighttext>) + опыт на Rust от 1 года ЛИБО глубокий опыт на Rust от...",
+      "responsibility": "Разработка и поддержка надёжного B2B API для клиентов. Проектирование API с фокусом на стабильность, отказоустойчивость и долгосрочную поддержку. "
+    },
+    "area": "Москва",
+    "published_at": "2025-12-17 17:54:02"
+  },
+  {
+    "id": "129142818",
+    "name": "Unity Developer на мобильную RTS",
+    "url": "https://hh.ru/vacancy/129142818",
+    "company": "Gear Games",
+    "company_url": "https://hh.ru/employer/3305437",
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "...Android и iOS. C#, Unity, IL2CPP. Zenject, UniTask, UniRx, UnityWebRequest, Addressables, OdinInspector. GitLab, Teamcity, OpenSearch. <highlighttext>Java</highlighttext>, FireBase, UnityIAP.",
+      "responsibility": "Внедрение новых фич и игровых механик. Разработка нового и поддержание уже существующего кода. Вёрстка UI и написание логики под него. "
+    },
+    "area": "Волгоград",
+    "published_at": "2025-12-29 12:54:24"
+  },
+  {
+    "id": "128366102",
+    "name": "Java-разработчик",
+    "url": "https://hh.ru/vacancy/128366102",
+    "company": "DCloud",
+    "company_url": "https://hh.ru/employer/4770322",
+    "salary_to": 250000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Понимание рабочей этики (в общении с командой и заказчиком). Hard-skills: Уверенное владение <highlighttext>Java</highlighttext> 11+. Опыт работы со Spring...",
+      "responsibility": "Проект: Разработка высоконагруженной распределённой системы на <highlighttext>Java</highlighttext> с микросервисной архитектурой. Проект реализуется с нуля — фокус на масштабируемости, отказоустойчивости и автоматизации..."
+    },
+    "area": "Иннополис",
+    "published_at": "2025-12-03 10:30:16"
+  },
+  {
+    "id": "128296647",
+    "name": "Инженер-программист",
+    "url": "https://hh.ru/vacancy/128296647",
+    "company": "Научно-производственное предприятие Завод Искра",
+    "company_url": "https://hh.ru/employer/1871496",
+    "salary_to": 74250,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Знание языков программирования: С#, C++, <highlighttext>Java</highlighttext>, Arduino, IDE, Phiton. Базовый технический английский.",
+      "responsibility": "Разработка программного обеспечения."
+    },
+    "area": "Ульяновск",
+    "published_at": "2025-12-30 09:19:58"
+  },
+  {
+    "id": "128982647",
+    "name": "DevOps",
+    "url": "https://hh.ru/vacancy/128982647",
+    "company": "Rendez-Vous",
+    "company_url": "https://hh.ru/employer/7465",
+    "salary_to": 250000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Умение понимать back-end и/или front-end также будет весомым плюсом (PHP/<highlighttext>JAVA</highlighttext>). Желателен опыт с Gravitee apim. ",
+      "responsibility": "Администрирование тестовых сред (работа с сертификатами, mTLS, конфигурирование серверов в кластерах Kubernetes, S3). Адаптация и развитие CI/CD на..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-23 16:36:55"
+  },
+  {
+    "id": "122014957",
+    "name": "Cтажёр-разработчик автоматизированных тестов",
+    "url": "https://hh.ru/vacancy/122014957",
+    "company": "Точка Качества",
+    "company_url": "https://hh.ru/employer/8644487",
+    "experience": "Нет опыта",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Базовые знания любого языка программирования с поддержкой ООП (<highlighttext>Java</highlighttext>, C#, Python наши основные языки). Базовые навыки работы со средами программирования...",
+      "responsibility": "Разработка автоматизированных тестов. Запуск и анализ результатов автоматизированных тестов. Настройка и поддержка окружения для запуска автоматизированных тестов. Взаимодействие с проектной..."
+    },
+    "area": "Казань",
+    "published_at": "2025-12-21 15:35:51"
+  },
+  {
+    "id": "128785094",
+    "name": "Java-разработчик",
+    "url": "https://hh.ru/vacancy/128785094",
+    "company": "Bell Integrator",
+    "company_url": "https://hh.ru/employer/6189",
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Что такое tools и MCP. Плюсом будет опыт использования Spring AI. Владение <highlighttext>Java</highlighttext> 15+ и/или Kotlin, Spring Framework...",
+      "responsibility": null
+    },
+    "area": "Москва",
+    "published_at": "2025-12-16 14:03:57"
+  },
+  {
+    "id": "120851177",
+    "name": "Junior DevOps engineer",
+    "url": "https://hh.ru/vacancy/120851177",
+    "company": "Бизнес Технологии",
+    "company_url": "https://hh.ru/employer/14809",
+    "salary_from": 100000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Оконченное среднее профессиональное или высшее образование.",
+      "responsibility": "Участие в проектировании и разработки CI/CD инфраструктуры. Автоматизация процессов сборки и запуска приложений. Развертка и настройка демонстрационных стендов. "
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2026-01-08 09:58:25"
+  },
+  {
+    "id": "128742459",
+    "name": "QA Automation Engineer",
+    "url": "https://hh.ru/vacancy/128742459",
+    "company": "РостДжоб",
+    "company_url": "https://hh.ru/employer/5167287",
+    "salary_from": 213000,
+    "salary_to": 214000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Понимание особенностей тестирования асинхронных взаимодействий. Уверенные знания <highlighttext>Java</highlighttext> Core. Уверенные знания Selenium/Selenide и Rest-assured (или аналогов). ",
+      "responsibility": "Регрессионное тестирование при постоянных релизах. Интеграционное тестирование. Анализ инцидентов. Расширение и поддержка текущих автотестов (<highlighttext>Java</highlighttext>/Kotlin). Верификация данных и корректности..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-15 11:34:33"
+  },
+  {
+    "id": "128430546",
+    "name": "Специалист по цифровым платформам и базам данных",
+    "url": "https://hh.ru/vacancy/128430546",
+    "company": "P&G Gillette",
+    "company_url": "https://hh.ru/employer/3010597",
+    "salary_from": 180000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 1 года до 3 лет",
+    "employment": "Полная занятость",
+    "schedule": "Полный день",
+    "description": "",
+    "snippet": {
+      "requirement": "Знание и опыт работы с PHP, Python, <highlighttext>Java</highlighttext> Script, SQL, JSON. Знание и опыт работы с инструментами Office 365 (Power...",
+      "responsibility": "Разработка и внедрение приложений на базе наших цифровых платформ (Plant Digital Platform) и Office 365 (Power BI, Power Automate и..."
+    },
+    "area": "Санкт-Петербург",
+    "published_at": "2026-01-03 13:25:22"
+  },
+  {
+    "id": "128305516",
+    "name": "Java-разработчик",
+    "url": "https://hh.ru/vacancy/128305516",
+    "company": "Снэп АйТи",
+    "company_url": "https://hh.ru/employer/10842295",
+    "salary_from": 175000,
+    "salary_to": 190000,
+    "salary_currency": "RUR",
+    "salary_gross": true,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Опыт работы на <highlighttext>Java</highlighttext> 8-21 от 4-х лет (на высоконагруженном коммерческом проекте от 2 лет). Опыт использования Spring...",
+      "responsibility": "Писать много качественного кода микросервисов на Spring. Прорабатывать интеграции, перфоманс и отказоустойчивость решений. Проводить командное code review. Расследовать и отлаживать..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-02 10:33:14"
+  },
+  {
+    "id": "128908765",
+    "name": "Консультант-аналитик технической поддержки",
+    "url": "https://hh.ru/vacancy/128908765",
+    "company": "ИНВИТРО",
+    "company_url": "https://hh.ru/employer/6093",
+    "salary_from": 146000,
+    "salary_to": 147000,
+    "salary_currency": "RUR",
+    "salary_gross": false,
+    "experience": "От 3 до 6 лет",
+    "employment": "Полная занятость",
+    "schedule": "Удаленная работа",
+    "description": "",
+    "snippet": {
+      "requirement": "Знание основ программирования на одном из языков (приветствуются <highlighttext>java</highlighttext>, c#). Аналитический склад ума, готовность к переработкам, грамотная речь, работа в...",
+      "responsibility": "Поддержка и консультирование сотрудников компании по вопросам работы программного обеспечения. Проведение работ по устранению сбоев, выявлению и исправлению причин возникновения..."
+    },
+    "area": "Москва",
+    "published_at": "2025-12-19 11:24:03"
+  },
+  {
+    "id": "100",
+    "name": "test",
+    "salary_from": null,
+    "salary_to": null,
+    "salary_currency": "RUB",
+    "company": "test",
+    "url": null,
+    "experience": "Не указан",
+    "description": "Описание отсутствует",
+    "area": "Не указан",
+    "published_at": null
+  }
+]
